@@ -1,0 +1,7 @@
+{
+  "name": "nutrition-ocr",
+  "version": "1.0.0",
+  "description": "iOS Apple Vision local OCR module for calorie-counter",
+  "main": "index.ts",
+  "private": true
+}
